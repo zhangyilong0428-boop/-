@@ -184,7 +184,7 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
-## 七、学习扩展点（写在简历里也好看）
+## 七、学习扩展点
 
 - 把同步 API 改成 `playwright.async_api`，用 asyncio 并发跑多账号
 - 接入 `pytest` + `pytest-playwright`，把每个流程改成测试用例
